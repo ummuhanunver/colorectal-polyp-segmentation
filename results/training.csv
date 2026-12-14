@@ -1,0 +1,41 @@
+Model,Epoch,Training,Validation
+U-Net · BCE,1,0.5165,0.4279
+U-Net · BCE,2,0.3836,0.3904
+U-Net · BCE,3,0.3530,0.4404
+U-Net · BCE,4,0.3458,0.3718
+U-Net · BCE,5,0.3363,0.4310
+U-Net · BCE,6,0.3221,0.3491
+U-Net · BCE,7,0.3156,0.3290
+U-Net · BCE,8,0.3156,0.3197
+U-Net · BCE,9,0.3120,0.3244
+U-Net · BCE,10,0.3015,0.3374
+U-Net · BCE + Dice,1,1.1862,1.2513
+U-Net · BCE + Dice,2,0.9885,0.9674
+U-Net · BCE + Dice,3,0.8908,0.8616
+U-Net · BCE + Dice,4,0.8302,0.8945
+U-Net · BCE + Dice,5,0.7981,0.7946
+U-Net · BCE + Dice,6,0.7873,0.9028
+U-Net · BCE + Dice,7,0.7338,0.8043
+U-Net · BCE + Dice,8,0.7373,0.8976
+U-Net · BCE + Dice,9,0.7165,0.7251
+U-Net · BCE + Dice,10,0.6650,0.7738
+Residual U-Net · BCE,1,0.3868,0.3585
+Residual U-Net · BCE,2,0.3150,0.3253
+Residual U-Net · BCE,3,0.2956,0.3066
+Residual U-Net · BCE,4,0.2827,0.2991
+Residual U-Net · BCE,5,0.2766,0.3073
+Residual U-Net · BCE,6,0.2599,0.2734
+Residual U-Net · BCE,7,0.2552,0.2554
+Residual U-Net · BCE,8,0.2361,0.2579
+Residual U-Net · BCE,9,0.2249,0.2405
+Residual U-Net · BCE,10,0.2175,0.2525
+Residual U-Net · BCE + Dice,1,1.0336,0.9873
+Residual U-Net · BCE + Dice,2,0.8976,0.8879
+Residual U-Net · BCE + Dice,3,0.8285,0.9284
+Residual U-Net · BCE + Dice,4,0.7784,0.8304
+Residual U-Net · BCE + Dice,5,0.7549,0.8754
+Residual U-Net · BCE + Dice,6,0.7220,0.7770
+Residual U-Net · BCE + Dice,7,0.6966,0.7603
+Residual U-Net · BCE + Dice,8,0.6639,0.7432
+Residual U-Net · BCE + Dice,9,0.6263,0.6308
+Residual U-Net · BCE + Dice,10,0.5839,0.6515
