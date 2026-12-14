@@ -1,0 +1,26 @@
+.stApp {background:radial-gradient(ellipse at 85% 0%,#163d40 0%,#101b28 35%,#090f19 75%);}
+.block-container {max-width:1200px;padding-top:2.5rem;}
+.brand {font-size:17px;font-weight:800;letter-spacing:2px;color:#b6f5dc;margin-bottom:18px;}
+.brand span,.kicker {font-size:11px;letter-spacing:3px;color:#91a9b4;font-weight:500;}
+.hero {padding:30px 0 38px;border-bottom:1px solid #344751;margin-bottom:28px;}
+.hero h1 {font-size:clamp(44px,6vw,84px);line-height:.98;letter-spacing:-.065em;font-weight:600;margin:15px 0;color:#eef8f5;}
+.hero h1 span {color:#82e7bd;}.hero p {color:#a5b9c5;font-size:15px;}
+.empty {min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px dashed #45616a;border-radius:28px;background:#12232c88;color:#a5b9c5;line-height:2;}
+.empty strong {font-size:24px;color:#e3f5ee;}.foot {border-top:1px solid #344751;margin-top:40px;padding:20px 0;color:#91a9b4;font-size:12px;}
+[data-testid="stFileUploaderDropzone"] {border:1px dashed #50786f;border-radius:18px;background:#14262d;}
+.stButton button {border-radius:30px;min-height:48px;}
+.block-container {max-width:1320px;padding-top:3rem;}
+.hero {padding:12px 0 24px;margin-bottom:16px;}
+.hero h1 {font-size:clamp(32px,4.4vw,62px);letter-spacing:-.055em;line-height:1.12;}
+.brand {font-size:24px;letter-spacing:-1px;}
+[data-testid="stMetric"] {background:#14262d99;border:1px solid #38534f;border-radius:18px;padding:16px;}
+[data-testid="stExpander"] {border-color:#38534f;border-radius:16px;}
+.stButton button[kind="primary"] {color:#102820;font-weight:700;}
+.block-container {max-width:1500px;padding-top:3.5rem;}
+.hero {padding:8px 0 18px;margin-bottom:12px;}
+.hero h1 {font-size:clamp(30px,4vw,54px);}
+[data-testid="stVerticalBlockBorderWrapper"] {border-radius:20px;background:linear-gradient(145deg,#17323a88,#101b2888);}
+[data-testid="stMetric"] {padding:10px;}
+[data-testid="stMetricValue"] {font-size:1.5rem;}
+[data-testid="stImage"] img {border-radius:12px;}
+.stButton button[kind="primary"] {color:#102820;}

@@ -1,0 +1,5 @@
+Model,Dice,IoU
+U-Net · BCE,0.3753,0.2737
+U-Net · BCE + Dice,0.5321,0.4188
+Residual U-Net · BCE,0.6303,0.5185
+Residual U-Net · BCE + Dice,0.648,0.5308
